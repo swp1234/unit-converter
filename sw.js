@@ -1,4 +1,4 @@
-const CACHE_NAME = 'unit-converter-v3';
+const CACHE_NAME = 'unit-converter-v4';
 const URLS_TO_CACHE = [
   './',
   './index.html',
