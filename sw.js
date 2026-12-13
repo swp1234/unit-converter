@@ -1,4 +1,4 @@
-const CACHE_NAME = 'unit-converter-v4';
+const CACHE_NAME = 'unit-converter-v4-bridge225';
 const URLS_TO_CACHE = [
   './',
   './index.html',
