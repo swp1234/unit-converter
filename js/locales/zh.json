@@ -134,7 +134,7 @@
     "faq3Q": "转换记录与收藏单位会上传至服务器吗？",
     "faq3A": "绝不。所有转换过程、历史日志与收藏项完全保存在浏览器本地的localStorage中，无外部数据传输。",
     "reviewDate": "学术与编辑审阅：2026年11月",
-    "reviewTeam": "DopaBrain 计算计量学系列"
+    "reviewTeam": "DopaBrain 编辑"
   },
   "nav": {
     "back": "DopaBrain 首页"

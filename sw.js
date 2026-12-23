@@ -1,4 +1,4 @@
-const CACHE_NAME = 'unit-converter-v7-bridge225-pngld-viral1';
+const CACHE_NAME = 'unit-converter-v8-bridge225-pngld-viral1';
 const URLS_TO_CACHE = [
   './',
   './index.html',

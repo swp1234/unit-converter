@@ -134,7 +134,7 @@
     "faq3Q": "Are my conversion histories or custom favorites saved on external servers?",
     "faq3A": "Never. All conversion operations, recent history logs, and saved favorites are processed and stored locally in your browser via localStorage with zero external server communication.",
     "reviewDate": "Editorial Review: November 2026",
-    "reviewTeam": "DopaBrain Computational Metrology Series"
+    "reviewTeam": "DopaBrain editorial"
   },
   "nav": {
     "back": "DopaBrain Home"

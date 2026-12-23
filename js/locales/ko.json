@@ -134,7 +134,7 @@
     "faq3Q": "변환 기록이나 즐겨찾기 단위가 외부 서버에 전송되나요?",
     "faq3A": "전혀 전송되지 않습니다. 모든 연산과 즐겨찾기, 최근 변환 내역은 브라우저 localStorage에 100% 로컬로 보관됩니다.",
     "reviewDate": "학술 및 편집 검토: 2026년 11월",
-    "reviewTeam": "DopaBrain 계산 계량학 시리즈"
+    "reviewTeam": "DopaBrain 편집"
   },
   "nav": {
     "back": "DopaBrain 홈"

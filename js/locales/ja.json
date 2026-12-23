@@ -134,7 +134,7 @@
     "faq3Q": "計算履歴やお気に入りは外部に保存されますか？",
     "faq3A": "一切保存されません。すべての計算履歴やお気に入りはブラウザのlocalStorage内に100%ローカル保存されます。",
     "reviewDate": "監修・編集：2026年11月",
-    "reviewTeam": "DopaBrain 計量学シリーズ"
+    "reviewTeam": "DopaBrain 編集"
   },
   "nav": {
     "back": "DopaBrain ホーム"
