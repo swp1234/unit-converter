@@ -244,7 +244,7 @@ class UnitConverterApp {
 
     getInputUnit(input, position) {
         const label = input.closest('.input-group')?.querySelector('.unit-label')?.textContent || '';
-        const dataAttr = input.dataset.unit;
+        const dataAttr = input.dataset.unit || input.closest('.input-group')?.querySelector('.unit-label')?.dataset.unit;
 
         // Map labels to units
         const unitMap = {

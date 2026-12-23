@@ -169,5 +169,16 @@
     "title": "Teste de Estresse e Plano 7 Dias",
     "desc": "Avalie seu equilíbrio de estresse em 5 áreas e monte um plano gratuito de 7 dias.",
     "cta": "Fazer Teste de Estresse →"
+  },
+  "presets": {
+    "temperature": "Febre ℃→℉",
+    "area": "33 pyeong → ㎡"
+  },
+  "unitLabels": {
+    "pyeong": "pyeong",
+    "don": "don",
+    "nyang": "nyang",
+    "doe": "doe",
+    "hop": "hop"
   }
 }

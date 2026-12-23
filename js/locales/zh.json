@@ -169,5 +169,16 @@
     "title": "压力水平自测与7天重置方案",
     "desc": "从5个维度评估当前压力负荷，免费生成专属7天恢复计划。",
     "cta": "开始压力测试 →"
+  },
+  "presets": {
+    "temperature": "体温 ℃→℉",
+    "area": "33坪 → ㎡"
+  },
+  "unitLabels": {
+    "pyeong": "坪",
+    "don": "don",
+    "nyang": "nyang",
+    "doe": "doe",
+    "hop": "hop"
   }
 }

@@ -169,5 +169,16 @@
     "title": "Test de Stress & Plan 7 Jours",
     "desc": "Évaluez votre équilibre de stress sur 5 axes et recevez un plan sur 7 jours.",
     "cta": "Tester mon stress →"
+  },
+  "presets": {
+    "temperature": "Fièvre ℃→℉",
+    "area": "33 pyeong → ㎡"
+  },
+  "unitLabels": {
+    "pyeong": "pyeong",
+    "don": "don",
+    "nyang": "nyang",
+    "doe": "doe",
+    "hop": "hop"
   }
 }

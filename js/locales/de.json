@@ -169,5 +169,16 @@
     "title": "Stresslevel-Check & 7-Tage-Plan",
     "desc": "Prüfe deine Stressbalance in 5 Bereichen und erstelle deinen privaten 7-Tage-Plan.",
     "cta": "Stresstest starten →"
+  },
+  "presets": {
+    "temperature": "Körpertemp. ℃→℉",
+    "area": "33 pyeong → ㎡"
+  },
+  "unitLabels": {
+    "pyeong": "pyeong",
+    "don": "don",
+    "nyang": "nyang",
+    "doe": "doe",
+    "hop": "hop"
   }
 }

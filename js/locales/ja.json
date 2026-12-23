@@ -169,5 +169,16 @@
     "title": "ストレスレベル診断＆7日間プラン",
     "desc": "5つの領域で現在のストレス状態をチェックし、7日間の回復プランを作りましょう。",
     "cta": "ストレス診断へ →"
+  },
+  "presets": {
+    "temperature": "体温 ℃→℉",
+    "area": "33坪 → ㎡"
+  },
+  "unitLabels": {
+    "pyeong": "坪",
+    "don": "don",
+    "nyang": "nyang",
+    "doe": "doe",
+    "hop": "hop"
   }
 }

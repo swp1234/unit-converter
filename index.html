@@ -241,8 +241,8 @@
         <div class="quick-presets">
             <h3 class="presets-title" data-i18n="sections.quickPresets">자주 쓰는 변환</h3>
             <div class="preset-chips" id="preset-chips">
-                <button class="preset-chip" data-from="pyeong" data-to="sqm" data-category="area" data-value="33">33평 → ㎡</button>
-                <button class="preset-chip" data-from="c" data-to="f" data-category="temperature" data-value="36.5">체온 ℃→℉</button>
+                <button class="preset-chip" data-from="pyeong" data-to="sqm" data-category="area" data-value="33" data-i18n="presets.area">33평 → ㎡</button>
+                <button class="preset-chip" data-from="c" data-to="f" data-category="temperature" data-value="36.5" data-i18n="presets.temperature">체온 ℃→℉</button>
                 <button class="preset-chip" data-from="kg" data-to="lb" data-category="weight" data-value="70">70kg → lb</button>
                 <button class="preset-chip" data-from="km" data-to="m" data-category="length" data-value="1">1km → m</button>
                 <button class="preset-chip" data-from="l" data-to="gal" data-category="volume" data-value="1">1L → gal</button>
@@ -258,7 +258,7 @@
                     <div class="input-group">
                         <label for="length-input-1" data-i18n="units.length.pyeong">평 (pyeong)</label>
                         <input type="number" id="length-input-1" class="unit-input" placeholder="0" step="0.01">
-                        <span class="unit-label">평</span>
+                        <span class="unit-label" data-unit="pyeong" data-i18n="unitLabels.pyeong">평</span>
                     </div>
                     <div class="swap-btn">⇄</div>
                     <div class="input-group">
@@ -301,13 +301,13 @@
                     <div class="input-group">
                         <label data-i18n="units.weight.don">돈 (don - 전통)</label>
                         <input type="number" class="unit-input weight-variant" data-unit="don" placeholder="0" step="0.1">
-                        <span class="unit-label">돈</span>
+                        <span class="unit-label" data-unit="don" data-i18n="unitLabels.don">돈</span>
                     </div>
                     <div class="separator-text" data-i18n="buttons.or">또는</div>
                     <div class="input-group">
                         <label data-i18n="units.weight.nyang">냥 (nyang - 전통)</label>
                         <input type="number" class="unit-input weight-variant" data-unit="nyang" placeholder="0" step="0.01">
-                        <span class="unit-label">냥</span>
+                        <span class="unit-label" data-unit="nyang" data-i18n="unitLabels.nyang">냥</span>
                     </div>
                 </div>
             </div>
@@ -355,13 +355,13 @@
                     <div class="input-group">
                         <label data-i18n="units.volume.doe">되 (doe - 전통)</label>
                         <input type="number" class="unit-input volume-variant" data-unit="doe" placeholder="0" step="0.1">
-                        <span class="unit-label">되</span>
+                        <span class="unit-label" data-unit="doe" data-i18n="unitLabels.doe">되</span>
                     </div>
                     <div class="separator-text" data-i18n="buttons.or">또는</div>
                     <div class="input-group">
                         <label data-i18n="units.volume.hop">홉 (hop - 전통)</label>
                         <input type="number" class="unit-input volume-variant" data-unit="hop" placeholder="0" step="0.01">
-                        <span class="unit-label">홉</span>
+                        <span class="unit-label" data-unit="hop" data-i18n="unitLabels.hop">홉</span>
                     </div>
                 </div>
             </div>
@@ -378,7 +378,7 @@
                     <div class="input-group">
                         <label for="area-input-2" data-i18n="units.area.pyeong">평 (pyeong)</label>
                         <input type="number" id="area-input-2" class="unit-input" placeholder="0" step="0.01">
-                        <span class="unit-label">평</span>
+                        <span class="unit-label" data-unit="pyeong" data-i18n="unitLabels.pyeong">평</span>
                     </div>
                 </div>
                 <div class="unit-row">
